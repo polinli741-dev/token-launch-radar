@@ -1,6 +1,7 @@
 # Token Launch Radar — 197 pre-token protocols, $4.49B implied value, 985 costed farm steps
 
 [![make.fun · token-radar-01](https://make.fun/badge/token-radar-01.svg)](https://make.fun/bounty/token-radar-01?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
+[![rank](https://make.fun/badge/token-radar-01/polinli741-dev/token-launch-radar/rank.svg)](https://make.fun/bounty/token-radar-01) [![reward](https://make.fun/badge/token-radar-01/polinli741-dev/token-launch-radar/reward.svg)](https://make.fun/bounty/token-radar-01)
 
 A radar for protocols whose token does not exist yet, built for make.fun's
 [Build the best token launch radar](https://make.fun/bounty/token-radar-01) bounty.
